@@ -1,2 +1,2 @@
 # Movie Ticket Booking System
-Starter repository for CSCN73010 Assignment 3.
+sebastian solorzano software quality3 assignment 4 submission, based off starter repository
